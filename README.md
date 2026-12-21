@@ -1,7 +1,16 @@
 # professor_teoria_musical
-# 🎼 Professor de Teoria Musical
+
+ # 🎼 Professor de Teoria Musical
 
 > Projeto desenvolvido como exercício de criação de um **Gemini Notebook** temático. O tema escolhido foi **Teoria Musical**, com a proposta de construir um professor virtual capaz de orientar uma aprendizagem progressiva — do absoluto zero aos níveis avançados.
+
+## 🚀 Acesse o professor de Teoria Musical
+
+> **🎓 Abra o Gemini Notebook e converse com o professor virtual:**
+>
+> 👉 **[ACESSAR PROFESSOR DE TEORIA MUSICAL](https://notebook.google.com/notebook/c4b160e6-eb26-4112-b08b-387a010d1349)**
+
+---
 
 ---
 
@@ -246,4 +255,3 @@ professor-de-teoria-musical/
 **Plataforma:** Gemini Notebook  
 **Tema:** Teoria Musical  
 **Idioma da documentação:** Português
-
