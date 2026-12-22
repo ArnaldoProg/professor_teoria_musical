@@ -65,7 +65,6 @@ As fontes foram reunidas por dois caminhos: recomendações obtidas em uma conve
 - [Vídeo 02 — YouTube](https://www.youtube.com/watch?v=kBuSJCI61kM)
 - [Vídeo 03 — YouTube](https://www.youtube.com/watch?v=5NTOVCqCKp8)
 - [Vídeo 04 — YouTube](https://www.youtube.com/watch?v=1yCtunzHKtE)
-- [Vídeo 05 — YouTube](https://www.youtube.com/watch?v=1yCtunzHKtE) *(mesmo link do vídeo 04, mantido conforme a lista original)*
 - [Vídeo 06 — YouTube](https://www.youtube.com/watch?v=EGNAhYK4tEo)
 - [Vídeo 07 — YouTube](https://www.youtube.com/watch?v=OT84gBP0x14)
 - [Vídeo 08 — YouTube](https://www.youtube.com/watch?v=e1s4UNdFPbk)
