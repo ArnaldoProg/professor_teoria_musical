@@ -65,13 +65,13 @@ As fontes foram reunidas por dois caminhos: recomendações obtidas em uma conve
 - [Vídeo 02 — YouTube](https://www.youtube.com/watch?v=kBuSJCI61kM)
 - [Vídeo 03 — YouTube](https://www.youtube.com/watch?v=5NTOVCqCKp8)
 - [Vídeo 04 — YouTube](https://www.youtube.com/watch?v=1yCtunzHKtE)
-- [Vídeo 06 — YouTube](https://www.youtube.com/watch?v=EGNAhYK4tEo)
-- [Vídeo 07 — YouTube](https://www.youtube.com/watch?v=OT84gBP0x14)
-- [Vídeo 08 — YouTube](https://www.youtube.com/watch?v=e1s4UNdFPbk)
-- [Vídeo 09 — YouTube](https://www.youtube.com/watch?v=Zr6DMhv4sqA)
-- [Vídeo 10 — YouTube](https://www.youtube.com/watch?v=LzWfO7QqHFA)
-- [Vídeo 11 — YouTube](https://www.youtube.com/watch?v=fPYyJZQf01Y)
-- [Vídeo 12 — YouTube](https://www.youtube.com/watch?v=V3fBcqaptHM)
+- [Vídeo 05 — YouTube](https://www.youtube.com/watch?v=EGNAhYK4tEo)
+- [Vídeo 06 — YouTube](https://www.youtube.com/watch?v=OT84gBP0x14)
+- [Vídeo 07 — YouTube](https://www.youtube.com/watch?v=e1s4UNdFPbk)
+- [Vídeo 08 — YouTube](https://www.youtube.com/watch?v=Zr6DMhv4sqA)
+- [Vídeo 09 — YouTube](https://www.youtube.com/watch?v=LzWfO7QqHFA)
+- [Vídeo 10 — YouTube](https://www.youtube.com/watch?v=fPYyJZQf01Y)
+- [Vídeo 11 — YouTube](https://www.youtube.com/watch?v=V3fBcqaptHM)
 
 ### 4. Fontes de texto
 
